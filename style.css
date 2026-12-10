@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body: New York Times background, no washed-out overlay */
+
+body {
+    background-color: #ffffff; /* fallback if the image fails to load */
+    background-image: url("New York Times.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: 'Playfair Display', serif;
+    color: #111;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 30px auto 0;
+}
+
+/* Navigation */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 18px;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #d4a373;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.overlay {
+    max-width: 900px;
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 50px;
+    border: 4px solid black;
+}
+
+.hero h1 {
+    font-family: 'ChunkFive', serif;
+    font-size: 7rem;
+    letter-spacing: 4px;
+    color: #111;
+}
+
+.hero h2 {
+    margin-top: 10px;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.intro {
+    margin-top: 30px;
+    font-size: 1.1rem;
+}
+
+/* Sections */
+
+section {
+    padding: 120px 10%;
+}
+
+/* Solid backing so titles stay readable over the newspaper image */
+.section-title {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    border-bottom: 3px solid black;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.92);
+}
+
+/* Character Set */
+
+.character-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-left: 10px solid black;
+}
+
+.alphabet,
+.numbers,
+.punctuation {
+    font-family: 'ChunkFive', serif;
+    margin-bottom: 25px;
+}
+
+.alphabet {
+    font-size: 3rem;
+    line-height: 1.5;
+}
+
+.numbers {
+    font-size: 4rem;
+}
+
+.punctuation {
+    font-size: 2.5rem;
+}
+
+/* Display Section */
+
+.display-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.word {
+    font-family: 'ChunkFive', serif;
+    background-color: rgba(0, 0, 0, 0.88);
+    color: white;
+    padding: 60px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.word:hover {
+    transform: scale(1.05);
+}
+
+.one {
+    font-size: 4rem;
+}
+
+.two {
+    font-size: 5rem;
+    letter-spacing: 3px;
+}
+
+.three {
+    font-size: 4.5rem;
+    text-transform: uppercase;
+}
+
+.four {
+    font-size: 6rem;
+}
+
+/* Body Copy */
+
+.body-layout {
+    column-count: 2;
+    column-gap: 60px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 50px;
+    font-size: 1.1rem;
+}
+
+/* Clustering */
+
+.cluster-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.cluster-card {
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 30px;
+    border-top: 8px solid black;
+}
+
+.cluster-card h3 {
+    font-family: 'ChunkFive', serif;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background-color: black;
+    color: white;
+    letter-spacing: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .display-grid,
+    .cluster-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .body-layout {
+        column-count: 1;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .word {
+        font-size: 3rem !important;
+    }
+}
